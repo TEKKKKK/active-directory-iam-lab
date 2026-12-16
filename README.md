@@ -152,7 +152,22 @@ states; they do not capture every individual file operation.
 
 ## Evidence
 
-Screenshots are organized in [screenshots/](screenshots/).
+Screenshots are stored in the repository root. Selected evidence:
+
+- [Directory structure](AD-OU-Structure.png)
+- [Employee account inventory](Employee-Accounts-Status.png)
+- [Department group membership](Department-Group-Membership.png)
+- [Security group nesting](Access-Group-Nesting.png)
+- [HR permissions](Baseline-Permissions-HR.png)
+- [Finance and IT permissions](Baseline-Permissions-Finance-IT.png)
+- [Emma's HR access before transfer](HR-Access-Allowed-Emma.png)
+- [Emma's HR access revoked](Mover-Emma-HR-Access-Revoked.png)
+- [Emma's Finance access granted](Mover-Emma-Finance-Access-Granted.png)
+- [Liam's account disabled and groups removed](Leaver-Liam-Disabled-And-Groups-Removed.png)
+- [Liam's sign-in blocked](Leaver-Liam-Login-Blocked.png)
+- [James's IT access](IT-Access-Allowed-James.png)
+- [James denied HR access](IT-James-HR-Access-Denied.png)
+- [James denied Finance access](IT-James-Finance-Access-Denied.png)
 
 | Area | Evidence filenames |
 |---|---|
