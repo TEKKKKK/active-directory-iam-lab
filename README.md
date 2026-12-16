@@ -169,21 +169,6 @@ Screenshots are stored in the repository root. Selected evidence:
 - [James denied HR access](IT-James-HR-Access-Denied.png)
 - [James denied Finance access](IT-James-Finance-Access-Denied.png)
 
-| Area | Evidence filenames |
-|---|---|
-| Directory structure | AD-OU-Structure |
-| Account inventory | Employee-Accounts-Status |
-| Employee group membership | Department-Group-Membership |
-| Security group nesting | Access-Group-Nesting |
-| Permission baseline | Baseline-Permissions-HR; Baseline-Permissions-Finance-IT |
-| HR access tests | HR-Access-Allowed-Emma; HR-Access-Denied-Liam |
-| Department transfer | Mover-Emma-HR-Access-Revoked; Mover-Emma-Finance-Access-Granted |
-| Leaver workflow | Leaver-Liam-Login-Identity; Leaver-Liam-Login-Blocked; Leaver-Liam-Disabled-And-Groups-Removed |
-| IT access tests | IT-Access-Allowed-James; IT-James-HR-Access-Denied; IT-James-Finance-Access-Denied |
-
-Filenames are listed without extensions to accommodate the uploaded
-image format. Historical screenshots represent different stages of
-the lab, not simultaneous account states.
 
 ## Troubleshooting
 
